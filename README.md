@@ -330,6 +330,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 - [veusz](https://veusz.github.io/) - Python multiplatform GUI plotting tool and graphing library
 
 ### Matplotlib extensions
+- [alcyone-fig-qa](https://github.com/alcyonecraft/alcyone-fig-qa) - Zero-dependency CLI to calibrate journal print font sizes (>=7 pt), verify PNG effective DPI (>=300), and catch Type 3 bitmap fonts in PDF figures.
 - [mpld3](https://github.com/mpld3/mpld3) - Renders matplotlib figures as interactive D3.js graphics in the browser.
 - [Quibbler](https://github.com/Technion-Kishony-lab/quibbler) - Your data and anything you plot is effortlessly live and interactive.
 - [SciencePlots](https://github.com/garrettj403/SciencePlots) - Matplotlib styles for scientific figures and journal publications.
