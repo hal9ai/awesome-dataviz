@@ -122,6 +122,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 - [chartjs-chart-financial](https://github.com/chartjs/chartjs-chart-financial) - Chart.js module that adds candlestick and OHLC chart types.
 - [dxcharts-lite](https://github.com/devexperts/dxcharts-lite) - Flexible financial charting library based on HTML5 canvas.
 - [HQChart](https://github.com/jones2000/HQChart) - K-line and stock charts with a technical indicator scripting engine, for web pages and WeChat mini programs.
+- [Kalshi Regulated Markets MCP](https://github.com/theluckystrike/kalshi-regulated-markets-api-mcp) - Live CFTC-regulated Kalshi prediction market contracts, pricing, and orderbook depth over MCP.
 - [KLineChart](https://github.com/klinecharts/KLineChart) - Lightweight, highly customizable candlestick (k-line) chart with zero dependencies and mobile support.
 - [Lightweight Charts](https://github.com/tradingview/lightweight-charts) - Performant HTML5 canvas financial charts, from TradingView.
 - [Lightweight Charts React Components](https://github.com/ukorvl/lightweight-charts-react-components) - Declarative React components for financial charts built on TradingView Lightweight Charts.
