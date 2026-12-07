@@ -258,7 +258,6 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 - [fl_chart](https://github.com/imaNNeo/fl_chart) - Customizable Flutter chart library with line, bar, pie, scatter and radar charts.
 - [flutter_map](https://github.com/fleaflet/flutter_map) - Vendor-free, customizable interactive map package for Flutter.
 - [Graphic](https://github.com/entronad/graphic) - Grammar of graphics data visualization and charting library for Flutter.
-- [Syncfusion Flutter Charts](https://www.syncfusion.com/flutter-widgets/flutter-charts) - Charts for Flutter on Android, iOS, web, Windows, macOS and Linux with zooming and panning, trackball, crosshair, real-time updates and animation.
 
 ## Golang tools
 - [asciigraph](https://github.com/guptarohit/asciigraph) - Lightweight ASCII line graphs for command-line apps.
@@ -320,7 +319,8 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 - [OxyPlot](https://github.com/oxyplot/oxyplot) - Cross-platform plotting library for .NET.
 - [Plotly.NET](https://github.com/plotly/Plotly.NET) - Interactive charts for F# and C#, based on Plotly.js.
 - [ScottPlot](https://github.com/ScottPlot/ScottPlot) - Interactive plotting library for .NET with WinForms, WPF, Avalonia, Blazor and other controls.
-- [Syncfusion .NET MAUI Charts](https://www.syncfusion.com/maui-controls/maui-cartesian-charts) - Cartesian charts for .NET MAUI with zooming and panning, tooltips, trackball, crosshair, trendlines and export to JPEG and PNG.
+- [Syncfusion Toolkit for .NET MAUI](https://github.com/syncfusion/maui-toolkit) - Open-source (MIT) .NET MAUI controls, including cartesian, circular, funnel, polar, pyramid, spark and sunburst charts.
+- [Syncfusion Toolkit for Blazor](https://github.com/syncfusion/blazor-toolkit) - Open-source (MIT) Blazor components, including an interactive chart with line, bar, pie and other series, zooming, tooltips and legends.
 - [XCharts](https://github.com/XCharts-Team/XCharts) - Charting and data visualization library for Unity, built on UGUI.
 
 ## Python tools
