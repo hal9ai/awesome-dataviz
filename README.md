@@ -319,6 +319,8 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 - [OxyPlot](https://github.com/oxyplot/oxyplot) - Cross-platform plotting library for .NET.
 - [Plotly.NET](https://github.com/plotly/Plotly.NET) - Interactive charts for F# and C#, based on Plotly.js.
 - [ScottPlot](https://github.com/ScottPlot/ScottPlot) - Interactive plotting library for .NET with WinForms, WPF, Avalonia, Blazor and other controls.
+- [Syncfusion Toolkit for .NET MAUI](https://github.com/syncfusion/maui-toolkit) - Open-source (MIT) .NET MAUI controls, including cartesian, circular, funnel, polar, pyramid, spark and sunburst charts.
+- [Syncfusion Toolkit for Blazor](https://github.com/syncfusion/blazor-toolkit) - Open-source (MIT) Blazor components, including an interactive chart with line, bar, pie and other series, zooming, tooltips and legends.
 - [XCharts](https://github.com/XCharts-Team/XCharts) - Charting and data visualization library for Unity, built on UGUI.
 
 ## Python tools
