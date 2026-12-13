@@ -333,6 +333,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 - [mpld3](https://github.com/mpld3/mpld3) - Renders matplotlib figures as interactive D3.js graphics in the browser.
 - [Quibbler](https://github.com/Technion-Kishony-lab/quibbler) - Your data and anything you plot is effortlessly live and interactive.
 - [SciencePlots](https://github.com/garrettj403/SciencePlots) - Matplotlib styles for scientific figures and journal publications.
+- [SciPlot Studio](https://github.com/Dreamt-Deer-Waking-Fish/sciplot-studio) - Zero-CDN browser workbench and MIT starter templates for 600 DPI publication-ready Nature/Science/Cell/IEEE/NeurIPS Matplotlib & Seaborn figures with per-glyph CJK + Times New Roman font fallback.
 - [syd](https://github.com/landoskape/syd) - A package for making GUIs around matplotlib figures easy, fast, and streamlined.
 
 ### Grammar of graphics and declarative
