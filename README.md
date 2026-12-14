@@ -153,6 +153,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 - [react-map-gl](https://github.com/visgl/react-map-gl) - React components for MapLibre GL JS and Mapbox GL JS, maintained by vis.gl.
 - [TerriaJS](https://github.com/TerriaJS/terriajs) - Library for building web-based 2D and 3D geospatial data explorers with catalogs of map layers.
 - [VectorAtlas](https://vectoratlas.menelabs.com/) - Free, 80KB SVG world map with one path per country, id-keyed by ISO 3166-1 alpha-2 code, ready for choropleths.
+- [Play Size Comparison](https://playsizecomparison.com/city-size-comparison) - Browser-based equal-area LAEA visualizer comparing 30 urban footprints (JRC GHS-UCDB 2025) and 84 equal-area 3D countries alongside an MIT orthographic scale dataset ([real-world-scale-247](https://github.com/soler-yang/real-world-scale-247)).
 
 ### d3
 - [D3.js](https://github.com/d3/d3) - JavaScript library for producing dynamic, data-driven visualizations with SVG, Canvas and HTML.
