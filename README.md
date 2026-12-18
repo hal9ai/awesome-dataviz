@@ -161,6 +161,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 ### React
 - [Ant Design Charts](https://github.com/ant-design/ant-design-charts) - React chart library based on AntV, with statistical charts, graphs and maps.
 - [BizCharts](https://github.com/alibaba/BizCharts) - Data visualization library based on G2 and React.
+- [Bklit UI](https://github.com/bklit/bklit-ui) - Animated React chart components built with D3 and Motion, styled with Tailwind CSS and installed through the shadcn CLI.
 - [DevExtreme React Chart](https://devexpress.github.io/devextreme-reactive/react/chart/) - High-performance plugin-based React chart for Bootstrap and Material Design.
 - [echarts-for-react](https://github.com/hustcc/echarts-for-react) - React wrapper for Apache ECharts.
 - [Graphic Walker](https://github.com/Kanaries/graphic-walker) - An embeddable React component that functions as an open source alternative to Tableau, which allows data scientists to analyze data and visualize patterns with simple drag-and-drop operations.
