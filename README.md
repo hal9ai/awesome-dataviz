@@ -274,6 +274,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 - [ChartView](https://github.com/AppPear/ChartView) - Line, bar and pie chart views built with SwiftUI.
 - [Core Plot](https://github.com/core-plot/core-plot) - 2D plotting framework for macOS, iOS and tvOS.
 - [JBChartView](https://github.com/Jawbone/JBChartView) - Charting library for both line and bar graphs.
+- [Liveline Swift](https://github.com/ParthJadhav/liveline-swift) - SwiftUI charts for streaming data, with candlesticks, scrubbing and VoiceOver support.
 - [PNChart](https://github.com/kevinzhow/PNChart) - A simple and beautiful chart lib used in Piner and CoinsMan.
 - [SwiftCharts](https://github.com/ivnsch/SwiftCharts) - Customizable charts library for iOS.
 
