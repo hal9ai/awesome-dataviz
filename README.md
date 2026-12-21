@@ -243,6 +243,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 - [Apache Superset](https://github.com/apache/superset) - Data exploration and visualization platform with a no-code chart builder, SQL IDE and dashboards.
 - [DataLens](https://github.com/datalens-tech/datalens) - Business intelligence and data visualization system, originally developed at Yandex.
 - [datart](https://github.com/running-elephant/datart) - Data visualization platform for building reports, dashboards and data stories.
+- [dbt Charts](https://github.com/dbt-labs/dbt-charts) - A language-first BI layer, a clear YAML syntax for dashboards that's easy for agents to write and humans to audit.
 - [Evidence](https://github.com/evidence-dev/evidence) - Business intelligence as code: build reports and dashboards with SQL and Markdown.
 - [Grafana](https://github.com/grafana/grafana) - Observability and data visualization platform for metrics, logs and traces from many data sources.
 - [Kibana](https://github.com/elastic/kibana) - Visualization and dashboard UI for data stored in Elasticsearch.
