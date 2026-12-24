@@ -334,6 +334,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 - [Quibbler](https://github.com/Technion-Kishony-lab/quibbler) - Your data and anything you plot is effortlessly live and interactive.
 - [SciencePlots](https://github.com/garrettj403/SciencePlots) - Matplotlib styles for scientific figures and journal publications.
 - [syd](https://github.com/landoskape/syd) - A package for making GUIs around matplotlib figures easy, fast, and streamlined.
+- [Tavotto](https://github.com/Tavotto/Tavotto) - Visual editor for matplotlib figures and multi-panel pages that leaves the plotting script unchanged.
 
 ### Grammar of graphics and declarative
 - [altair](https://altair-viz.github.io/) - Declarative statistical visualizations, based on Vega-Lite.
