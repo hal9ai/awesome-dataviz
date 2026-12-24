@@ -136,6 +136,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 - [COBE](https://github.com/shuding/cobe) - Lightweight WebGL globe library of about 5 kB, with configurable markers.
 - [DataMaps](https://github.com/markmarkoh/datamaps) - Interactive SVG maps using D3.js.
 - [Deck.gl](https://deck.gl/) - WebGL framework for visual exploratory data analysis of large datasets.
+- [devatlas](https://devatlas-xi.vercel.app) - Interactive globe ranking 700+ GitHub developers by region, homed in Ghana. Static site, no backend, open dataset. ([Source Code](https://github.com/Boy-Offi9/devatlas))
 - [Dipper](https://github.com/antvis/dipper) - Map application development framework powered by L7, maintained by Alibaba.
 - [globe.gl](https://github.com/vasturiano/globe.gl) - UI component for globe data visualization using Three.js/WebGL.
 - [Globedots](https://github.com/swamoth/globedots) - Dot-matrix WebGL2 globe in 17 kB with markers, arcs, labels, heat maps, and a day-night line.
