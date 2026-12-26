@@ -557,6 +557,7 @@ Tools that are not tied to a particular platform or language.
 
 ## Websites
 - [Ann K. Emery](https://annkemery.com/)'s blog
+- [BenchAtlas](https://otterllm.github.io/BenchAtlas) - Interactive data visualization mapping thousands of Hugging Face benchmarks across years to reveal how the LLM capability frontier clusters, shifts, and expands. [Source](https://otterllm.github.io/BenchAtlas)
 - [Data Visualization Society](https://www.datavisualizationsociety.com/) - The Data Visualization Society is an organization dedicated to fostering community for data visualization professionals.
 - [eagereyes](https://eagereyes.org/)
 - [EvergreenData](https://stephanieevergreen.com/)
