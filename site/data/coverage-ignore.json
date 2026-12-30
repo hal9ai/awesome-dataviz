@@ -16,6 +16,10 @@
   "reason": "Wraps Highcharts, which is not open source."
  },
  {
+  "repo": "Aaryan1524/Visualize",
+  "reason": "Reviewed 2026-12-30: agent skill for animated 3D explainers and cutaway diagrams, not a data visualization library (out of scope)."
+ },
+ {
   "repo": "ag-grid/ag-grid",
   "reason": "Reviewed 2026-10-05: not a data visualization library (out of scope)."
  },
@@ -132,6 +136,10 @@
   "reason": "Reviewed 2026-10-05: not a data visualization library (out of scope)."
  },
  {
+  "repo": "c2g-dev/city2graph",
+  "reason": "Reviewed 2026-12-30: geospatial graph construction for GNNs, not a visualization library (out of scope)."
+ },
+ {
   "repo": "Canner/WrenAI",
   "reason": "Reviewed 2026-10-05: not a data visualization library (out of scope)."
  },
@@ -154,6 +162,10 @@
  {
   "repo": "ChatLab/ChatLab",
   "reason": "Reviewed 2026-10-05: not a data visualization library (out of scope)."
+ },
+ {
+  "repo": "chenglou/handwired",
+  "reason": "Reviewed 2026-12-30: compiler from JavaScript to neural networks (out of scope)."
  },
  {
   "repo": "christabor/flask_jsondash",
@@ -186,6 +198,10 @@
  {
   "repo": "covid19india/covid19india.github.io",
   "reason": "Reviewed 2026-10-05: not a data visualization library (out of scope)."
+ },
+ {
+  "repo": "CrossGL/crosstl",
+  "reason": "Reviewed 2026-12-30: GPU shader transpiler (out of scope)."
  },
  {
   "repo": "crynta/terax-ai",
@@ -228,6 +244,10 @@
   "reason": "Reviewed 2026-10-05: not a data visualization library (out of scope)."
  },
  {
+  "repo": "DeaDBeeF-Player/deadbeef",
+  "reason": "Reviewed 2026-12-30: audio player (out of scope)."
+ },
+ {
   "repo": "deepnote/deepnote",
   "reason": "App framework or notebook; not visualization-first."
  },
@@ -250,6 +270,10 @@
  {
   "repo": "domlysz/BlenderGIS",
   "reason": "Reviewed 2026-10-05: not a data visualization library (out of scope)."
+ },
+ {
+  "repo": "doorlessai/explainer-video",
+  "reason": "Reviewed 2026-12-30: agent skill for producing general explainer videos (motion graphics, animation, 3D scenes), not a data visualization library (out of scope)."
  },
  {
   "repo": "dotnet/Silk.NET",
@@ -400,6 +424,10 @@
   "reason": "Reviewed 2026-10-05: not a data visualization library (out of scope)."
  },
  {
+  "repo": "iart-ai/motion-skills",
+  "reason": "Reviewed 2026-12-30: agent skills for motion graphics and video production, not a data visualization library (out of scope)."
+ },
+ {
   "repo": "im2nguyen/rover",
   "reason": "Developer tool (profiler, bundle or code visualizer), not a data visualization library."
  },
@@ -430,6 +458,10 @@
  {
   "repo": "jasondavies/d3-cloud",
   "reason": "D3 plugin; D3 plugins are covered by Awesome D3, linked from the d3 section."
+ },
+ {
+  "repo": "jberg/butterchurn",
+  "reason": "Reviewed 2026-12-30: music visualizer recreating Milkdrop (audio-reactive graphics, not data visualization)."
  },
  {
   "repo": "jeecgboot/jimureport",
@@ -554,6 +586,10 @@
  {
   "repo": "marimo-team/marimo",
   "reason": "App framework or notebook; not visualization-first."
+ },
+ {
+  "repo": "mark-when/antemeridiem",
+  "reason": "Reviewed 2026-12-30: markdown and timeline editor application, not a data visualization library (out of scope)."
  },
  {
   "repo": "mark-when/markwhen",
@@ -706,6 +742,10 @@
  {
   "repo": "Nyandwi/machine_learning_complete",
   "reason": "Reviewed 2026-10-05: not a data visualization library (out of scope)."
+ },
+ {
+  "repo": "OffcierCia/On-Chain-Investigations-Tools-List",
+  "reason": "Reviewed 2026-12-30: curated list of investigation tools, not a visualization library (out of scope)."
  },
  {
   "repo": "oh-my-mermaid/oh-my-mermaid",
@@ -1074,6 +1114,10 @@
  {
   "repo": "unhappychoice/gitlogue",
   "reason": "Developer tool (profiler, bundle or code visualizer), not a data visualization library."
+ },
+ {
+  "repo": "usagi/rust-memory-container-cs",
+  "reason": "Reviewed 2026-12-30: memory layout cheat-sheet and diagrams, not a data visualization library (out of scope)."
  },
  {
   "repo": "vaexio/vaex",

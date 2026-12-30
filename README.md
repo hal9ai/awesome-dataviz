@@ -221,6 +221,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 - [DecoView](https://github.com/bmarrdev/android-DecoView-charting) - Animated circular wheel chart library.
 - [HelloCharts](https://github.com/lecho/hellocharts-android) - Android chart library with line, column, pie, bubble and combo charts, plus zoom and scroll.
 - [MPAndroidChart](https://github.com/PhilJay/MPAndroidChart) - A powerful & easy to use chart library.
+- [Timeline Visualizer](https://github.com/mahlernim/google-timeline-visualizer) - Turns your Google Location History into an animated travel map video, as an Android app and a web app.
 - [Vico](https://github.com/patrykandpatrick/vico) - Extensible chart library for Jetpack Compose and Compose Multiplatform.
 - [WilliamChart](https://github.com/diogobernardino/WilliamChart) - Simple chart library.
 
@@ -253,6 +254,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 - [Kibana](https://github.com/elastic/kibana) - Visualization and dashboard UI for data stored in Elasticsearch.
 - [Lightdash](https://github.com/lightdash/lightdash) - BI tool that turns dbt projects into metrics, charts and dashboards.
 - [Metabase](https://github.com/metabase/metabase) - Business intelligence tool for querying data and building dashboards, with embedded analytics.
+- [nao](https://github.com/getnao/nao) - Open source agentic BI tool that builds dashboards, data apps and reports from a context layer your data team controls.
 - [Observable Framework](https://github.com/observablehq/framework) - Static site generator for data apps, dashboards and reports using JavaScript, SQL and Markdown.
 - [OpenSearch Dashboards](https://github.com/opensearch-project/OpenSearch-Dashboards) - Visualization and dashboard UI for OpenSearch; Apache-2.0 fork of Kibana 7.10.
 - [Perses](https://github.com/perses/perses) - CNCF dashboard tool and open dashboard specification for observability data such as Prometheus metrics.
